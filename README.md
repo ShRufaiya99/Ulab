@@ -13,7 +13,7 @@ This project is a high-quality clone of the **UY Lab** education platform landin
 - **CSS3:** For layouts (Flexbox/Grid), custom styling, and responsive design.
 
 ### 🔗 Live Demo:
-View the project here: [https://shrufaiya99.github.io](https://shrufaiya99.github.io)
+View the project here: https://shrufaiya99.github.io/UY-lab/
 
 ---
 *Built as a part of my Frontend Development journey at Creative IT Institute.*
